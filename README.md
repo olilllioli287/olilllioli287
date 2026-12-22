@@ -66,6 +66,10 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white">
   <img alt="Shell" src="https://img.shields.io/badge/Shell-4eaa25?style=flat-square&logo=gnubash&logoColor=white">
   <img alt="AI agents" src="https://img.shields.io/badge/AI_agents-2f8f89?style=flat-square">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-10a37f?style=flat-square">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285f4?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="DeepSeek Harness" src="https://img.shields.io/badge/DeepSeek_Harness-4d6bfe?style=flat-square&logo=deepseek&logoColor=white">
 </p>
 
 ---
